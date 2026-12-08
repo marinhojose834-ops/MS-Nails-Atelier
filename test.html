@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Gallery</title>
+    <style>
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            padding: 10px;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            cursor: pointer;
+        }
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+        .testimonial-card {
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="gallery-grid">
+        <!-- Gallery items will be added here -->
+    </div>
+
+    <div class="testimonial-grid">
+        <!-- Testimonials will be added here -->
+    </div>
+
+    <script>
+        // Simple test to verify functions exist
+        console.log("Testing gallery initialization...");
+        
+        function initGallery() {
+            const galleryContainer = document.querySelector('.gallery-grid');
+            if (galleryContainer) {
+                galleryContainer.innerHTML = '<div class="gallery-item"><img src="https://via.placeholder.com/300" alt="Test image"></div>';
+                console.log("Gallery initialized");
+            }
+        }
+
+        function initTestimonials() {
+            const testimonialGrid = document.querySelector('.testimonial-grid');
+            if (testimonialGrid) {
+                testimonialGrid.innerHTML = '<div class="testimonial-card"><p>Testimonial text</p></div>';
+                console.log("Testimonials initialized");
+            }
+        }
+
+        // Initialize everything
+        initGallery();
+        initTestimonials();
+    </script>
+</body>
+</html>
